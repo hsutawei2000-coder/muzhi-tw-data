@@ -72,10 +72,10 @@ KEEP_ALL = {'twse_exr', 'tpex_exr', 'twse_exrd'} | set(SNAP)  # 不受 KEEP_DAYS
 
 # 找網址格式用的候選（第四欄：要存多少位元組，預設 6000）
 PROBE = [
-    ('tpex_exr_pre', SNAP['tpex_exr_pre'], None, 6000),
-    ('tpex_divpol', SNAP['tpex_divpol'], None, 6000),
-    ('twse_t49u_d2012', 'https://www.twse.com.tw/rwd/zh/exRight/TWT49UDetail?STK_NO=2610&T1=20120109&response=json', None, 3000),
-    ('tpex_exr_2010', 'https://www.tpex.org.tw/www/zh-tw/bulletin/exDailyQ?startDate=2010/07/01&endDate=2010/07/31&response=json', None, 3000),
+    ('twse_t86', 'https://www.twse.com.tw/rwd/zh/fund/T86?date={ymd}&selectType=ALLBUT0999&response=json', None, 3000000),
+    ('twse_bfi82u', 'https://www.twse.com.tw/rwd/zh/fund/BFI82U?type=day&dayDate={ymd}&response=json', None, 20000),
+    ('tpex_insti', 'https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&sect=EW&date={ymds}&response=json', None, 3000000),
+    ('tpex_insti_oa', 'https://www.tpex.org.tw/openapi/v1/tpex_3insti_daily_trading', None, 3000000),
 ]
 
 _last = {}
