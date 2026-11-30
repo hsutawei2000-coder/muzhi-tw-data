@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'daily、backfill、probe 或 inst（只抓三大法人）'
+        description: 'daily、backfill、probe、inst（只抓三大法人）或 isum（只抓法人買賣金額合計）'
         default: 'daily'
       days:
         description: 'backfill／inst 要回補的平日天數'
@@ -43,7 +43,7 @@ jobs:
             N=$(tr -cd '0-9' < backfill.txt 2>/dev/null || true)
             if [ -n "$N" ] && [ "$N" -gt 0 ]; then python3 fetch.py backfill "$N"; else python3 fetch.py daily 0; fi
           else
-            case "$MODE" in daily|backfill|probe|inst) ;; *) echo "mode 只能是 daily、backfill、probe、inst"; exit 1;; esac
+            case "$MODE" in daily|backfill|probe|inst|isum) ;; *) echo "mode 只能是 daily、backfill、probe、inst、isum"; exit 1;; esac
             python3 fetch.py "$MODE" "$DAYS"
           fi
       - name: 存回倉庫

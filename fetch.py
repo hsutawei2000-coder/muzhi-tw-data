@@ -509,9 +509,9 @@ def main():
     if mode == 'probe':
         probe()
         return
-    if mode == 'inst':
+    if mode in ('inst', 'isum'):   # isum：只抓上市、上櫃三大法人買賣金額合計（回補長期歷史用）
         log = []
-        run_dated(weekdays_back(n if n > 0 else 6), log, only=INST_DS)
+        run_dated(weekdays_back(n if n > 0 else 6), log, only=INST_DS if mode == 'inst' else ('twse_bfi82u', 'tpex_inst_sum'))
         prune()
         manifest(log)
         ok = sum(1 for x in log if x['ok'])
