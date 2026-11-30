@@ -27,6 +27,8 @@ jobs:
     timeout-minutes: 170
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # 手動觸發時預設是觸發當下的版本；改抓執行當下的最新版，避免和別輪的存檔衝突
       - name: 下載
         timeout-minutes: 150
         env:
@@ -52,4 +54,5 @@ jobs:
           git add -A raw probe 2>/dev/null || true
           if git diff --cached --quiet; then echo "沒有新資料"; exit 0; fi
           git commit -q -m "資料 $(TZ=Asia/Taipei date '+%F %H:%M')"
-          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          # 別輪先存了檔：重新接在最新版後面，衝突時以這一輪的檔案為準（manifest.json 下一輪會重算）
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; git rebase --abort 2>/dev/null || true; sleep 5; done
