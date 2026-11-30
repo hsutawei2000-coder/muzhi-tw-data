@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 06:52",
+ "updated": "2026-12-01 07:41",
  "datasets": {
   "taifex_inst_cp": {
    "n": 6,
@@ -117,72 +117,5 @@
    "last": "2026-11-30"
   }
  },
- "lastRun": [
-  {
-   "ds": "taifex_txf",
-   "date": "2026-12",
-   "ok": false,
-   "info": "not cp950"
-  },
-  {
-   "ds": "taifex_pcr_m",
-   "date": "2026-12",
-   "ok": false,
-   "info": "日期,賣權成交量,買權成交量,買賣權成交量比率%,賣權未平倉量,買權未平倉量,買賣權未平倉量比率%"
-  },
-  {
-   "ds": "taifex_inst_fo",
-   "date": "2026-11-30",
-   "ok": true,
-   "info": "HTTP 200 1490B"
-  },
-  {
-   "ds": "taifex_inst_fut",
-   "date": "2026-11-27",
-   "ok": true,
-   "info": "HTTP 200 33958B"
-  },
-  {
-   "ds": "taifex_inst_cp",
-   "date": "2026-11-27",
-   "ok": true,
-   "info": "HTTP 200 15587B"
-  },
-  {
-   "ds": "taifex_pcr",
-   "date": "2026-11-27",
-   "ok": true,
-   "info": "HTTP 200 3538B"
-  },
-  {
-   "ds": "twse_exr_pre",
-   "date": null,
-   "ok": true,
-   "info": "rows=34"
-  },
-  {
-   "ds": "tpex_exr_pre",
-   "date": null,
-   "ok": true,
-   "info": "rows=19"
-  },
-  {
-   "ds": "twse_divpol",
-   "date": null,
-   "ok": true,
-   "info": "rows=1280"
-  },
-  {
-   "ds": "tpex_divpol",
-   "date": null,
-   "ok": true,
-   "info": "rows=2483"
-  },
-  {
-   "ds": "twse_exrd",
-   "date": null,
-   "ok": true,
-   "info": "new=0 todo=0 left=0"
-  }
- ]
+ "lastRun": []
 }
