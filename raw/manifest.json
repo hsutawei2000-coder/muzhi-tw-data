@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 23:23",
+ "updated": "2026-12-01 00:02",
  "datasets": {
   "taifex_inst_cp": {
    "n": 6,
@@ -37,14 +37,19 @@
    "last": "latest"
   },
   "tpex_exr": {
-   "n": 203,
+   "n": 204,
    "first": "2010-01",
-   "last": "2026-11"
+   "last": "2026-12"
   },
   "tpex_exr_pre": {
    "n": 1,
    "first": "latest",
    "last": "latest"
+  },
+  "tpex_insti": {
+   "n": 6,
+   "first": "2026-11-23",
+   "last": "2026-11-30"
   },
   "tpex_margin": {
    "n": 236,
@@ -61,15 +66,20 @@
    "first": "2025-12-08",
    "last": "2026-11-30"
   },
+  "twse_bfi82u": {
+   "n": 6,
+   "first": "2026-11-23",
+   "last": "2026-11-30"
+  },
   "twse_divpol": {
    "n": 1,
    "first": "latest",
    "last": "latest"
   },
   "twse_exr": {
-   "n": 203,
+   "n": 204,
    "first": "2010-01",
-   "last": "2026-11"
+   "last": "2026-12"
   },
   "twse_exr_pre": {
    "n": 1,
@@ -95,56 +105,133 @@
    "n": 236,
    "first": "2025-12-08",
    "last": "2026-11-30"
+  },
+  "twse_t86": {
+   "n": 6,
+   "first": "2026-11-23",
+   "last": "2026-11-30"
   }
  },
  "lastRun": [
   {
-   "ds": "twse_margin",
+   "ds": "twse_t86",
    "date": "2026-11-30",
    "ok": true,
-   "info": "rows=1317"
+   "info": "rows=1354"
   },
   {
-   "ds": "twse_sbl",
+   "ds": "twse_bfi82u",
    "date": "2026-11-30",
    "ok": true,
-   "info": "rows=1318"
+   "info": "rows=6"
   },
   {
-   "ds": "twse_qfii",
+   "ds": "tpex_insti",
    "date": "2026-11-30",
    "ok": true,
-   "info": "rows=1377"
+   "info": "rows=906"
   },
   {
-   "ds": "tpex_margin",
-   "date": "2026-11-30",
+   "ds": "twse_t86",
+   "date": "2026-11-27",
    "ok": true,
-   "info": "rows=924"
+   "info": "rows=1359"
   },
   {
-   "ds": "tpex_sbl",
-   "date": "2026-11-30",
+   "ds": "twse_bfi82u",
+   "date": "2026-11-27",
    "ok": true,
-   "info": "rows=935"
+   "info": "rows=6"
   },
   {
-   "ds": "tpex_qfii",
-   "date": "2026-11-30",
+   "ds": "tpex_insti",
+   "date": "2026-11-27",
+   "ok": true,
+   "info": "rows=872"
+  },
+  {
+   "ds": "twse_t86",
+   "date": "2026-11-26",
+   "ok": true,
+   "info": "rows=1361"
+  },
+  {
+   "ds": "twse_bfi82u",
+   "date": "2026-11-26",
+   "ok": true,
+   "info": "rows=6"
+  },
+  {
+   "ds": "tpex_insti",
+   "date": "2026-11-26",
+   "ok": true,
+   "info": "rows=894"
+  },
+  {
+   "ds": "twse_t86",
+   "date": "2026-11-25",
+   "ok": true,
+   "info": "rows=1361"
+  },
+  {
+   "ds": "twse_bfi82u",
+   "date": "2026-11-25",
+   "ok": true,
+   "info": "rows=6"
+  },
+  {
+   "ds": "tpex_insti",
+   "date": "2026-11-25",
    "ok": true,
    "info": "rows=900"
   },
   {
-   "ds": "taifex_txf",
-   "date": "2026-11",
+   "ds": "twse_t86",
+   "date": "2026-11-24",
    "ok": true,
-   "info": "rows=63"
+   "info": "rows=1347"
+  },
+  {
+   "ds": "twse_bfi82u",
+   "date": "2026-11-24",
+   "ok": true,
+   "info": "rows=6"
+  },
+  {
+   "ds": "tpex_insti",
+   "date": "2026-11-24",
+   "ok": true,
+   "info": "rows=925"
+  },
+  {
+   "ds": "twse_t86",
+   "date": "2026-11-23",
+   "ok": true,
+   "info": "rows=1370"
+  },
+  {
+   "ds": "twse_bfi82u",
+   "date": "2026-11-23",
+   "ok": true,
+   "info": "rows=6"
+  },
+  {
+   "ds": "tpex_insti",
+   "date": "2026-11-23",
+   "ok": true,
+   "info": "rows=922"
+  },
+  {
+   "ds": "taifex_txf",
+   "date": "2026-12",
+   "ok": false,
+   "info": "not cp950"
   },
   {
    "ds": "taifex_pcr_m",
-   "date": "2026-11",
-   "ok": true,
-   "info": "rows=21"
+   "date": "2026-12",
+   "ok": false,
+   "info": "日期,賣權成交量,買權成交量,買賣權成交量比率%,賣權未平倉量,買權未平倉量,買賣權未平倉量比率%"
   },
   {
    "ds": "taifex_inst_fo",

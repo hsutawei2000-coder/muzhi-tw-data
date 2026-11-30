@@ -1,42 +1,42 @@
 {
  "day": "2026-11-30",
- "at": "2026-11-30 23:22",
+ "at": "2026-11-30 23:58",
  "results": [
   {
-   "name": "twse_t86",
-   "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+   "name": "tpex_sum_a",
+   "url": "https://www.tpex.org.tw/www/zh-tw/insti/summary?type=Daily&date=2026/11/30&response=json",
    "form": null,
    "status": 200,
    "type": "application/json;charset=UTF-8",
-   "bytes": 199674,
-   "sec": 3.7
+   "bytes": 1831,
+   "sec": 0.4
   },
   {
-   "name": "twse_bfi82u",
-   "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?type=day&dayDate=20261130&response=json",
+   "name": "tpex_sum_b",
+   "url": "https://www.tpex.org.tw/www/zh-tw/insti/summary?date=2026/11/30&response=json",
    "form": null,
    "status": 200,
    "type": "application/json;charset=UTF-8",
-   "bytes": 1563,
-   "sec": 1.2
+   "bytes": 1831,
+   "sec": 2.9
   },
   {
-   "name": "tpex_insti",
-   "url": "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&sect=EW&date=2026/11/30&response=json",
+   "name": "tpex_sum_c",
+   "url": "https://www.tpex.org.tw/web/stock/3insti/3insti_summary/3itrdsum_result.php?l=zh-tw&t=D&p=0&d=115/11/30",
    "form": null,
    "status": 200,
    "type": "application/json;charset=UTF-8",
-   "bytes": 143388,
-   "sec": 0.7
+   "bytes": 2142,
+   "sec": 4.2
   },
   {
-   "name": "tpex_insti_oa",
-   "url": "https://www.tpex.org.tw/openapi/v1/tpex_3insti_daily_trading",
+   "name": "tpex_swagger",
+   "url": "https://www.tpex.org.tw/openapi/swagger.json",
    "form": null,
    "status": 200,
    "type": "application/json",
-   "bytes": 856073,
-   "sec": 3.6
+   "bytes": 476923,
+   "sec": 4.6
   }
  ]
 }
