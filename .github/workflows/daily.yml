@@ -11,10 +11,10 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'daily、backfill 或 probe'
+        description: 'daily、backfill、probe 或 inst（只抓三大法人）'
         default: 'daily'
       days:
-        description: 'backfill 要回補的平日天數'
+        description: 'backfill／inst 要回補的平日天數'
         default: '0'
 permissions:
   contents: write
@@ -41,7 +41,7 @@ jobs:
             N=$(tr -cd '0-9' < backfill.txt 2>/dev/null || true)
             if [ -n "$N" ] && [ "$N" -gt 0 ]; then python3 fetch.py backfill "$N"; else python3 fetch.py daily 0; fi
           else
-            case "$MODE" in daily|backfill|probe) ;; *) echo "mode 只能是 daily、backfill、probe"; exit 1;; esac
+            case "$MODE" in daily|backfill|probe|inst) ;; *) echo "mode 只能是 daily、backfill、probe、inst"; exit 1;; esac
             python3 fetch.py "$MODE" "$DAYS"
           fi
       - name: 存回倉庫

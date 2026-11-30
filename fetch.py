@@ -36,7 +36,12 @@ DATED = {
     'tpex_margin': 'https://www.tpex.org.tw/www/zh-tw/margin/balance?date={ymds}&response=json',
     'tpex_sbl': 'https://www.tpex.org.tw/www/zh-tw/margin/sbl?date={ymds}&response=json',
     'tpex_qfii': 'https://www.tpex.org.tw/www/zh-tw/insti/qfii?date={ymds}&response=json',
+    'twse_t86': 'https://www.twse.com.tw/rwd/zh/fund/T86?date={ymd}&selectType=ALLBUT0999&response=json',      # 上市三大法人個股買賣超（股數）
+    'twse_bfi82u': 'https://www.twse.com.tw/rwd/zh/fund/BFI82U?type=day&dayDate={ymd}&response=json',          # 上市三大法人買賣金額
+    'tpex_insti': 'https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&sect=EW&date={ymds}&response=json',  # 上櫃三大法人個股買賣超
 }
+INST_DS = ('twse_t86', 'twse_bfi82u', 'tpex_insti')  # fetch.py inst N：只抓這幾個（每日更新前先觸發，避開排程延遲）
+KEEP_SHORT = {'twse_t86': 160, 'tpex_insti': 160}  # 個股法人明細檔案大，只留約 110 個交易日
 # 期交所歷史資料（一次下載一個月，存成 raw/<資料集>/<YYYY-MM>.csv.gz；當月每次重抓）
 MONTHLY = {
     'taifex_txf': ('https://www.taifex.com.tw/cht/3/futContractsDateDown', {'queryStartDate': '{m0}', 'queryEndDate': '{m1}', 'commodityId': 'TXF'}),
@@ -72,10 +77,10 @@ KEEP_ALL = {'twse_exr', 'tpex_exr', 'twse_exrd'} | set(SNAP)  # 不受 KEEP_DAYS
 
 # 找網址格式用的候選（第四欄：要存多少位元組，預設 6000）
 PROBE = [
-    ('twse_t86', 'https://www.twse.com.tw/rwd/zh/fund/T86?date={ymd}&selectType=ALLBUT0999&response=json', None, 3000000),
-    ('twse_bfi82u', 'https://www.twse.com.tw/rwd/zh/fund/BFI82U?type=day&dayDate={ymd}&response=json', None, 20000),
-    ('tpex_insti', 'https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&sect=EW&date={ymds}&response=json', None, 3000000),
-    ('tpex_insti_oa', 'https://www.tpex.org.tw/openapi/v1/tpex_3insti_daily_trading', None, 3000000),
+    ('tpex_sum_a', 'https://www.tpex.org.tw/www/zh-tw/insti/summary?type=Daily&date={ymds}&response=json', None, 20000),
+    ('tpex_sum_b', 'https://www.tpex.org.tw/www/zh-tw/insti/summary?date={ymds}&response=json', None, 20000),
+    ('tpex_sum_c', 'https://www.tpex.org.tw/web/stock/3insti/3insti_summary/3itrdsum_result.php?l=zh-tw&t=D&p=0&d={roc}', None, 20000),
+    ('tpex_swagger', 'https://www.tpex.org.tw/openapi/swagger.json', None, 3000000),
 ]
 
 _last = {}
@@ -284,13 +289,15 @@ def run_monthly(n, log):
                 save(ds, key, body, 'csv')
 
 
-def run_dated(days, log):
+def run_dated(days, log, only=None):
     now = dt.datetime.now(TW)
     for day in days:
         iso = day.isoformat()
         if day == now.date() and now.hour < 15:  # 當天下午三點前資料還沒出來
             continue
         for ds, tpl in DATED.items():
+            if only and ds not in only:
+                continue
             if os.path.exists(path(ds, iso)):
                 continue
             url = fmt(tpl, day)
@@ -457,8 +464,9 @@ def prune():
     for ds in os.listdir(RAW) if os.path.isdir(RAW) else []:
         if ds in KEEP_ALL:
             continue
+        c = (dt.datetime.now(TW).date() - dt.timedelta(days=KEEP_SHORT[ds])).isoformat() if ds in KEEP_SHORT else cut
         for fn in os.listdir(os.path.join(RAW, ds)) if os.path.isdir(os.path.join(RAW, ds)) else []:
-            if fn.endswith('.gz') and fn.split('.')[0] < cut[:len(fn.split('.')[0])]:
+            if fn.endswith('.gz') and fn.split('.')[0] < c[:len(fn.split('.')[0])]:
                 os.remove(os.path.join(RAW, ds, fn))
 
 
@@ -504,6 +512,17 @@ def main():
     n = int(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2].isdigit() else 0
     if mode == 'probe':
         probe()
+        return
+    if mode == 'inst':
+        log = []
+        run_dated(weekdays_back(n if n > 0 else 6), log, only=INST_DS)
+        prune()
+        manifest(log)
+        ok = sum(1 for x in log if x['ok'])
+        print(f'inst: {ok}/{len(log)} ok')
+        for x in log:
+            if not x['ok']:
+                print(x)
         return
     log = []
     run_dated(weekdays_back(n if mode == 'backfill' and n > 0 else 6), log)
