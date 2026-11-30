@@ -39,8 +39,9 @@ DATED = {
     'twse_t86': 'https://www.twse.com.tw/rwd/zh/fund/T86?date={ymd}&selectType=ALLBUT0999&response=json',      # 上市三大法人個股買賣超（股數）
     'twse_bfi82u': 'https://www.twse.com.tw/rwd/zh/fund/BFI82U?type=day&dayDate={ymd}&response=json',          # 上市三大法人買賣金額
     'tpex_insti': 'https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&sect=EW&date={ymds}&response=json',  # 上櫃三大法人個股買賣超
+    'tpex_inst_sum': 'https://www.tpex.org.tw/web/stock/3insti/3insti_summary/3itrdsum_result.php?l=zh-tw&t=D&p=0&d={roc}',  # 上櫃三大法人買賣金額（全部有價證券，對應證交所 BFI82U）
 }
-INST_DS = ('twse_t86', 'twse_bfi82u', 'tpex_insti')  # fetch.py inst N：只抓這幾個（每日更新前先觸發，避開排程延遲）
+INST_DS = ('twse_t86', 'twse_bfi82u', 'tpex_insti', 'tpex_inst_sum')  # fetch.py inst N：只抓這幾個（每日更新前先觸發，避開排程延遲）
 KEEP_SHORT = {'twse_t86': 160, 'tpex_insti': 160}  # 個股法人明細檔案大，只留約 110 個交易日
 # 期交所歷史資料（一次下載一個月，存成 raw/<資料集>/<YYYY-MM>.csv.gz；當月每次重抓）
 MONTHLY = {
@@ -76,12 +77,7 @@ SNAP_DROP = ('摘錄公司章程',)  # 股利分派情形裡的章程全文很�
 KEEP_ALL = {'twse_exr', 'tpex_exr', 'twse_exrd'} | set(SNAP)  # 不受 KEEP_DAYS 刪除
 
 # 找網址格式用的候選（第四欄：要存多少位元組，預設 6000）
-PROBE = [
-    ('tpex_sum_a', 'https://www.tpex.org.tw/www/zh-tw/insti/summary?type=Daily&date={ymds}&response=json', None, 20000),
-    ('tpex_sum_b', 'https://www.tpex.org.tw/www/zh-tw/insti/summary?date={ymds}&response=json', None, 20000),
-    ('tpex_sum_c', 'https://www.tpex.org.tw/web/stock/3insti/3insti_summary/3itrdsum_result.php?l=zh-tw&t=D&p=0&d={roc}', None, 20000),
-    ('tpex_swagger', 'https://www.tpex.org.tw/openapi/swagger.json', None, 3000000),
-]
+PROBE = []
 
 _last = {}
 _fail = {}
