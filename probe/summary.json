@@ -1,42 +1,42 @@
 {
- "day": "2026-11-20",
- "at": "2026-11-22 18:25",
+ "day": "2026-11-30",
+ "at": "2026-11-30 23:22",
  "results": [
   {
-   "name": "tpex_exr_pre",
-   "url": "https://www.tpex.org.tw/openapi/v1/tpex_exright_prepost",
-   "form": null,
-   "status": 200,
-   "type": "application/json",
-   "bytes": 29026,
-   "sec": 4.4
-  },
-  {
-   "name": "tpex_divpol",
-   "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap39_O",
-   "form": null,
-   "status": 200,
-   "type": "application/json",
-   "bytes": 5126249,
-   "sec": 23.9
-  },
-  {
-   "name": "twse_t49u_d2012",
-   "url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49UDetail?STK_NO=2610&T1=20120109&response=json",
+   "name": "twse_t86",
+   "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
    "form": null,
    "status": 200,
    "type": "application/json;charset=UTF-8",
-   "bytes": 522,
-   "sec": 2.5
+   "bytes": 199674,
+   "sec": 3.7
   },
   {
-   "name": "tpex_exr_2010",
-   "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/exDailyQ?startDate=2010/07/01&endDate=2010/07/31&response=json",
+   "name": "twse_bfi82u",
+   "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?type=day&dayDate=20261130&response=json",
    "form": null,
    "status": 200,
    "type": "application/json;charset=UTF-8",
-   "bytes": 30435,
-   "sec": 5.1
+   "bytes": 1563,
+   "sec": 1.2
+  },
+  {
+   "name": "tpex_insti",
+   "url": "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&sect=EW&date=2026/11/30&response=json",
+   "form": null,
+   "status": 200,
+   "type": "application/json;charset=UTF-8",
+   "bytes": 143388,
+   "sec": 0.7
+  },
+  {
+   "name": "tpex_insti_oa",
+   "url": "https://www.tpex.org.tw/openapi/v1/tpex_3insti_daily_trading",
+   "form": null,
+   "status": 200,
+   "type": "application/json",
+   "bytes": 856073,
+   "sec": 3.6
   }
  ]
 }
