@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-28 07:45",
+ "updated": "2026-11-30 11:12",
  "datasets": {
   "taifex_inst_cp": {
-   "n": 5,
+   "n": 6,
    "first": "2026-11-20",
-   "last": "2026-11-26"
+   "last": "2026-11-27"
   },
   "taifex_inst_fo": {
    "n": 6,
@@ -114,7 +114,7 @@
    "ds": "taifex_inst_fo",
    "date": "2026-11-27",
    "ok": true,
-   "info": "HTTP 200 1493B"
+   "info": "HTTP 200 3488B"
   },
   {
    "ds": "taifex_inst_fut",
@@ -124,9 +124,9 @@
   },
   {
    "ds": "taifex_inst_cp",
-   "date": "2026-11-26",
+   "date": "2026-11-27",
    "ok": true,
-   "info": "HTTP 200 15576B"
+   "info": "HTTP 200 15587B"
   },
   {
    "ds": "taifex_pcr",
