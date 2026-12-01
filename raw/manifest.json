@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 14:11",
+ "updated": "2026-12-01 18:30",
  "datasets": {
   "taifex_inst_cp": {
    "n": 7,
@@ -22,9 +22,9 @@
    "last": "2026-11-30"
   },
   "taifex_pcr_m": {
-   "n": 13,
+   "n": 14,
    "first": "2025-11",
-   "last": "2026-11"
+   "last": "2026-12"
   },
   "taifex_txf": {
    "n": 14,
@@ -47,14 +47,14 @@
    "last": "latest"
   },
   "tpex_inst_sum": {
-   "n": 249,
+   "n": 250,
    "first": "2025-11-19",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "tpex_insti": {
-   "n": 27,
+   "n": 28,
    "first": "2026-10-21",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "tpex_margin": {
    "n": 236,
@@ -62,9 +62,9 @@
    "last": "2026-11-30"
   },
   "tpex_qfii": {
-   "n": 236,
+   "n": 237,
    "first": "2025-12-08",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "tpex_sbl": {
    "n": 236,
@@ -72,9 +72,9 @@
    "last": "2026-11-30"
   },
   "twse_bfi82u": {
-   "n": 249,
+   "n": 250,
    "first": "2025-11-19",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "twse_divpol": {
    "n": 1,
@@ -112,12 +112,72 @@
    "last": "2026-11-30"
   },
   "twse_t86": {
-   "n": 27,
+   "n": 28,
    "first": "2026-10-21",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   }
  },
  "lastRun": [
+  {
+   "ds": "twse_margin",
+   "date": "2026-12-01",
+   "ok": false,
+   "info": "很抱歉，沒有符合條件的資料"
+  },
+  {
+   "ds": "twse_sbl",
+   "date": "2026-12-01",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "twse_qfii",
+   "date": "2026-12-01",
+   "ok": false,
+   "info": "查詢日期大於可查詢最大日期，請重新查詢!"
+  },
+  {
+   "ds": "tpex_margin",
+   "date": "2026-12-01",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "tpex_sbl",
+   "date": "2026-12-01",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "tpex_qfii",
+   "date": "2026-12-01",
+   "ok": true,
+   "info": "rows=899"
+  },
+  {
+   "ds": "twse_t86",
+   "date": "2026-12-01",
+   "ok": true,
+   "info": "rows=1354"
+  },
+  {
+   "ds": "twse_bfi82u",
+   "date": "2026-12-01",
+   "ok": true,
+   "info": "rows=6"
+  },
+  {
+   "ds": "tpex_insti",
+   "date": "2026-12-01",
+   "ok": true,
+   "info": "rows=900"
+  },
+  {
+   "ds": "tpex_inst_sum",
+   "date": "2026-12-01",
+   "ok": true,
+   "info": "rows=8"
+  },
   {
    "ds": "taifex_txf",
    "date": "2026-12",
@@ -127,14 +187,14 @@
   {
    "ds": "taifex_pcr_m",
    "date": "2026-12",
-   "ok": false,
-   "info": "日期,賣權成交量,買權成交量,買賣權成交量比率%,賣權未平倉量,買權未平倉量,買賣權未平倉量比率%"
+   "ok": true,
+   "info": "rows=1"
   },
   {
    "ds": "taifex_inst_fo",
    "date": "2026-11-30",
    "ok": true,
-   "info": "HTTP 200 3485B"
+   "info": "HTTP 200 1490B"
   },
   {
    "ds": "taifex_inst_fut",
@@ -158,7 +218,7 @@
    "ds": "twse_exr_pre",
    "date": null,
    "ok": true,
-   "info": "rows=41"
+   "info": "rows=61"
   },
   {
    "ds": "tpex_exr_pre",
