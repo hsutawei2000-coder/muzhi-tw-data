@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 12:48",
+ "updated": "2026-12-01 14:11",
  "datasets": {
   "taifex_inst_cp": {
    "n": 7,
@@ -27,9 +27,9 @@
    "last": "2026-11"
   },
   "taifex_txf": {
-   "n": 13,
+   "n": 14,
    "first": "2025-11",
-   "last": "2026-11"
+   "last": "2026-12"
   },
   "tpex_divpol": {
    "n": 1,
@@ -121,8 +121,8 @@
   {
    "ds": "taifex_txf",
    "date": "2026-12",
-   "ok": false,
-   "info": "not cp950"
+   "ok": true,
+   "info": "rows=3"
   },
   {
    "ds": "taifex_pcr_m",
@@ -164,7 +164,7 @@
    "ds": "tpex_exr_pre",
    "date": null,
    "ok": true,
-   "info": "rows=19"
+   "info": "rows=21"
   },
   {
    "ds": "twse_divpol",
