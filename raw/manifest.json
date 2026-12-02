@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-01 19:12",
+ "updated": "2026-12-02 15:14",
  "datasets": {
   "taifex_inst_cp": {
-   "n": 7,
+   "n": 8,
    "first": "2026-11-20",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "taifex_inst_fo": {
-   "n": 7,
+   "n": 8,
    "first": "2026-11-20",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "taifex_inst_fut": {
-   "n": 7,
+   "n": 8,
    "first": "2026-11-20",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "taifex_pcr": {
-   "n": 7,
+   "n": 8,
    "first": "2026-11-20",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "taifex_pcr_m": {
    "n": 14,
@@ -47,19 +47,19 @@
    "last": "latest"
   },
   "tpex_inst_sum": {
-   "n": 250,
+   "n": 251,
    "first": "2025-11-19",
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "tpex_insti": {
-   "n": 28,
+   "n": 29,
    "first": "2026-10-21",
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "tpex_margin": {
-   "n": 236,
+   "n": 237,
    "first": "2025-12-08",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "tpex_qfii": {
    "n": 237,
@@ -67,14 +67,14 @@
    "last": "2026-12-01"
   },
   "tpex_sbl": {
-   "n": 236,
+   "n": 237,
    "first": "2025-12-08",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "twse_bfi82u": {
-   "n": 250,
+   "n": 251,
    "first": "2025-11-19",
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "twse_divpol": {
    "n": 1,
@@ -97,19 +97,19 @@
    "last": "2026"
   },
   "twse_margin": {
-   "n": 236,
+   "n": 237,
    "first": "2025-12-08",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "twse_qfii": {
-   "n": 238,
+   "n": 239,
    "first": "2025-12-08",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "twse_sbl": {
-   "n": 236,
+   "n": 237,
    "first": "2025-12-08",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "twse_t86": {
    "n": 28,
@@ -117,5 +117,162 @@
    "last": "2026-12-01"
   }
  },
- "lastRun": []
+ "lastRun": [
+  {
+   "ds": "twse_margin",
+   "date": "2026-12-02",
+   "ok": false,
+   "info": "很抱歉，沒有符合條件的資料"
+  },
+  {
+   "ds": "twse_sbl",
+   "date": "2026-12-02",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "twse_qfii",
+   "date": "2026-12-02",
+   "ok": false,
+   "info": "查詢日期大於可查詢最大日期，請重新查詢!"
+  },
+  {
+   "ds": "tpex_margin",
+   "date": "2026-12-02",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "tpex_sbl",
+   "date": "2026-12-02",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "tpex_qfii",
+   "date": "2026-12-02",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "twse_t86",
+   "date": "2026-12-02",
+   "ok": false,
+   "info": "很抱歉，沒有符合條件的資料!"
+  },
+  {
+   "ds": "twse_bfi82u",
+   "date": "2026-12-02",
+   "ok": true,
+   "info": "rows=6"
+  },
+  {
+   "ds": "tpex_insti",
+   "date": "2026-12-02",
+   "ok": true,
+   "info": "rows=894"
+  },
+  {
+   "ds": "tpex_inst_sum",
+   "date": "2026-12-02",
+   "ok": true,
+   "info": "rows=8"
+  },
+  {
+   "ds": "twse_margin",
+   "date": "2026-12-01",
+   "ok": true,
+   "info": "rows=1317"
+  },
+  {
+   "ds": "twse_sbl",
+   "date": "2026-12-01",
+   "ok": true,
+   "info": "rows=1318"
+  },
+  {
+   "ds": "twse_qfii",
+   "date": "2026-12-01",
+   "ok": true,
+   "info": "rows=1377"
+  },
+  {
+   "ds": "tpex_margin",
+   "date": "2026-12-01",
+   "ok": true,
+   "info": "rows=924"
+  },
+  {
+   "ds": "tpex_sbl",
+   "date": "2026-12-01",
+   "ok": true,
+   "info": "rows=935"
+  },
+  {
+   "ds": "taifex_txf",
+   "date": "2026-12",
+   "ok": true,
+   "info": "rows=6"
+  },
+  {
+   "ds": "taifex_pcr_m",
+   "date": "2026-12",
+   "ok": true,
+   "info": "rows=2"
+  },
+  {
+   "ds": "taifex_inst_fo",
+   "date": "2026-12-01",
+   "ok": true,
+   "info": "HTTP 200 3484B"
+  },
+  {
+   "ds": "taifex_inst_fut",
+   "date": "2026-12-01",
+   "ok": true,
+   "info": "HTTP 200 33969B"
+  },
+  {
+   "ds": "taifex_inst_cp",
+   "date": "2026-12-01",
+   "ok": true,
+   "info": "HTTP 200 15582B"
+  },
+  {
+   "ds": "taifex_pcr",
+   "date": "2026-12-01",
+   "ok": true,
+   "info": "HTTP 200 3387B"
+  },
+  {
+   "ds": "twse_exr_pre",
+   "date": null,
+   "ok": true,
+   "info": "rows=61"
+  },
+  {
+   "ds": "tpex_exr_pre",
+   "date": null,
+   "ok": true,
+   "info": "rows=65"
+  },
+  {
+   "ds": "twse_divpol",
+   "date": null,
+   "ok": true,
+   "info": "rows=1280"
+  },
+  {
+   "ds": "tpex_divpol",
+   "date": null,
+   "ok": true,
+   "info": "rows=2483"
+  },
+  {
+   "ds": "twse_exrd",
+   "date": null,
+   "ok": true,
+   "info": "new=0 todo=0 left=0"
+  }
+ ]
 }
