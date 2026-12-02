@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 20:34",
+ "updated": "2026-12-02 21:18",
  "datasets": {
   "taifex_inst_cp": {
    "n": 8,
@@ -57,9 +57,9 @@
    "last": "2026-12-02"
   },
   "tpex_margin": {
-   "n": 237,
+   "n": 238,
    "first": "2025-12-08",
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "tpex_qfii": {
    "n": 238,
@@ -67,9 +67,9 @@
    "last": "2026-12-02"
   },
   "tpex_sbl": {
-   "n": 237,
+   "n": 238,
    "first": "2025-12-08",
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "twse_bfi82u": {
    "n": 251,
@@ -97,19 +97,19 @@
    "last": "2026"
   },
   "twse_margin": {
-   "n": 237,
+   "n": 238,
    "first": "2025-12-08",
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "twse_qfii": {
-   "n": 239,
+   "n": 240,
    "first": "2025-12-08",
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "twse_sbl": {
-   "n": 237,
+   "n": 238,
    "first": "2025-12-08",
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "twse_t86": {
    "n": 29,
@@ -121,38 +121,32 @@
   {
    "ds": "twse_margin",
    "date": "2026-12-02",
-   "ok": false,
-   "info": "很抱歉，沒有符合條件的資料"
+   "ok": true,
+   "info": "rows=1318"
   },
   {
    "ds": "twse_sbl",
    "date": "2026-12-02",
-   "ok": false,
-   "info": "rows=0"
+   "ok": true,
+   "info": "rows=1319"
   },
   {
    "ds": "twse_qfii",
    "date": "2026-12-02",
-   "ok": false,
-   "info": "查詢日期大於可查詢最大日期，請重新查詢!"
+   "ok": true,
+   "info": "rows=1377"
   },
   {
    "ds": "tpex_margin",
    "date": "2026-12-02",
-   "ok": false,
-   "info": "rows=0"
+   "ok": true,
+   "info": "rows=925"
   },
   {
    "ds": "tpex_sbl",
    "date": "2026-12-02",
-   "ok": false,
-   "info": "rows=0"
-  },
-  {
-   "ds": "tpex_qfii",
-   "date": "2026-12-02",
    "ok": true,
-   "info": "rows=899"
+   "info": "rows=936"
   },
   {
    "ds": "taifex_txf",
