@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 02:19",
+ "updated": "2026-12-05 06:04",
  "datasets": {
   "taifex_inst_cp": {
    "n": 10,
@@ -118,36 +118,6 @@
   }
  },
  "lastRun": [
-  {
-   "ds": "twse_margin",
-   "date": "2026-12-04",
-   "ok": true,
-   "info": "rows=1318"
-  },
-  {
-   "ds": "twse_sbl",
-   "date": "2026-12-04",
-   "ok": true,
-   "info": "rows=1319"
-  },
-  {
-   "ds": "twse_qfii",
-   "date": "2026-12-04",
-   "ok": true,
-   "info": "rows=1377"
-  },
-  {
-   "ds": "tpex_margin",
-   "date": "2026-12-04",
-   "ok": true,
-   "info": "rows=925"
-  },
-  {
-   "ds": "tpex_sbl",
-   "date": "2026-12-04",
-   "ok": true,
-   "info": "rows=936"
-  },
   {
    "ds": "taifex_txf",
    "date": "2026-12",
