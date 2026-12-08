@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 05:33",
+ "updated": "2026-12-09 07:42",
  "datasets": {
   "taifex_inst_cp": {
    "n": 12,
@@ -117,108 +117,5 @@
    "last": "2026-12-08"
   }
  },
- "lastRun": [
-  {
-   "ds": "twse_margin",
-   "date": "2026-12-08",
-   "ok": true,
-   "info": "rows=1320"
-  },
-  {
-   "ds": "twse_sbl",
-   "date": "2026-12-08",
-   "ok": true,
-   "info": "rows=1321"
-  },
-  {
-   "ds": "twse_qfii",
-   "date": "2026-12-08",
-   "ok": true,
-   "info": "rows=1379"
-  },
-  {
-   "ds": "tpex_margin",
-   "date": "2026-12-08",
-   "ok": true,
-   "info": "rows=926"
-  },
-  {
-   "ds": "tpex_sbl",
-   "date": "2026-12-08",
-   "ok": true,
-   "info": "rows=936"
-  },
-  {
-   "ds": "tpex_qfii",
-   "date": "2026-12-08",
-   "ok": true,
-   "info": "rows=901"
-  },
-  {
-   "ds": "taifex_txf",
-   "date": "2026-12",
-   "ok": true,
-   "info": "rows=18"
-  },
-  {
-   "ds": "taifex_pcr_m",
-   "date": "2026-12",
-   "ok": true,
-   "info": "rows=6"
-  },
-  {
-   "ds": "taifex_inst_fo",
-   "date": "2026-12-07",
-   "ok": true,
-   "info": "HTTP 200 3483B"
-  },
-  {
-   "ds": "taifex_inst_fut",
-   "date": "2026-12-07",
-   "ok": true,
-   "info": "HTTP 200 33970B"
-  },
-  {
-   "ds": "taifex_inst_cp",
-   "date": "2026-12-07",
-   "ok": true,
-   "info": "HTTP 200 15564B"
-  },
-  {
-   "ds": "taifex_pcr",
-   "date": "2026-12-07",
-   "ok": true,
-   "info": "HTTP 200 3232B"
-  },
-  {
-   "ds": "twse_exr_pre",
-   "date": null,
-   "ok": true,
-   "info": "rows=59"
-  },
-  {
-   "ds": "tpex_exr_pre",
-   "date": null,
-   "ok": true,
-   "info": "rows=67"
-  },
-  {
-   "ds": "twse_divpol",
-   "date": null,
-   "ok": true,
-   "info": "rows=1280"
-  },
-  {
-   "ds": "tpex_divpol",
-   "date": null,
-   "ok": true,
-   "info": "rows=2483"
-  },
-  {
-   "ds": "twse_exrd",
-   "date": null,
-   "ok": true,
-   "info": "new=0 todo=0 left=0"
-  }
- ]
+ "lastRun": []
 }
