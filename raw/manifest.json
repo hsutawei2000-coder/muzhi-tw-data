@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 12:39",
+ "updated": "2026-12-08 15:28",
  "datasets": {
   "taifex_inst_cp": {
    "n": 12,
@@ -47,14 +47,14 @@
    "last": "latest"
   },
   "tpex_inst_sum": {
-   "n": 254,
+   "n": 255,
    "first": "2025-11-19",
-   "last": "2026-12-07"
+   "last": "2026-12-08"
   },
   "tpex_insti": {
-   "n": 32,
+   "n": 33,
    "first": "2026-10-21",
-   "last": "2026-12-07"
+   "last": "2026-12-08"
   },
   "tpex_margin": {
    "n": 241,
@@ -72,9 +72,9 @@
    "last": "2026-12-07"
   },
   "twse_bfi82u": {
-   "n": 254,
+   "n": 255,
    "first": "2025-11-19",
-   "last": "2026-12-07"
+   "last": "2026-12-08"
   },
   "twse_divpol": {
    "n": 1,
@@ -119,16 +119,76 @@
  },
  "lastRun": [
   {
+   "ds": "twse_margin",
+   "date": "2026-12-08",
+   "ok": false,
+   "info": "很抱歉，沒有符合條件的資料"
+  },
+  {
+   "ds": "twse_sbl",
+   "date": "2026-12-08",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "twse_qfii",
+   "date": "2026-12-08",
+   "ok": false,
+   "info": "查詢日期大於可查詢最大日期，請重新查詢!"
+  },
+  {
+   "ds": "tpex_margin",
+   "date": "2026-12-08",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "tpex_sbl",
+   "date": "2026-12-08",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "tpex_qfii",
+   "date": "2026-12-08",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "twse_t86",
+   "date": "2026-12-08",
+   "ok": false,
+   "info": "很抱歉，沒有符合條件的資料!"
+  },
+  {
+   "ds": "twse_bfi82u",
+   "date": "2026-12-08",
+   "ok": true,
+   "info": "rows=6"
+  },
+  {
+   "ds": "tpex_insti",
+   "date": "2026-12-08",
+   "ok": true,
+   "info": "rows=883"
+  },
+  {
+   "ds": "tpex_inst_sum",
+   "date": "2026-12-08",
+   "ok": true,
+   "info": "rows=8"
+  },
+  {
    "ds": "taifex_txf",
    "date": "2026-12",
    "ok": true,
-   "info": "rows=15"
+   "info": "rows=18"
   },
   {
    "ds": "taifex_pcr_m",
    "date": "2026-12",
    "ok": true,
-   "info": "rows=5"
+   "info": "rows=6"
   },
   {
    "ds": "taifex_inst_fo",
@@ -164,7 +224,7 @@
    "ds": "tpex_exr_pre",
    "date": null,
    "ok": true,
-   "info": "rows=66"
+   "info": "rows=67"
   },
   {
    "ds": "twse_divpol",
