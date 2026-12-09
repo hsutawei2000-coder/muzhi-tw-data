@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 14:31",
+ "updated": "2026-12-09 19:11",
  "datasets": {
   "taifex_inst_cp": {
    "n": 13,
@@ -47,14 +47,14 @@
    "last": "latest"
   },
   "tpex_inst_sum": {
-   "n": 255,
+   "n": 256,
    "first": "2025-11-19",
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "tpex_insti": {
-   "n": 33,
+   "n": 34,
    "first": "2026-10-21",
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "tpex_margin": {
    "n": 242,
@@ -72,9 +72,9 @@
    "last": "2026-12-08"
   },
   "twse_bfi82u": {
-   "n": 255,
+   "n": 256,
    "first": "2025-11-19",
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "twse_divpol": {
    "n": 1,
@@ -112,77 +112,35 @@
    "last": "2026-12-08"
   },
   "twse_t86": {
-   "n": 33,
+   "n": 34,
    "first": "2026-10-21",
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   }
  },
  "lastRun": [
   {
-   "ds": "taifex_txf",
-   "date": "2026-12",
+   "ds": "twse_t86",
+   "date": "2026-12-09",
    "ok": true,
-   "info": "rows=21"
+   "info": "rows=1339"
   },
   {
-   "ds": "taifex_pcr_m",
-   "date": "2026-12",
+   "ds": "twse_bfi82u",
+   "date": "2026-12-09",
    "ok": true,
    "info": "rows=6"
   },
   {
-   "ds": "taifex_inst_fo",
-   "date": "2026-12-08",
+   "ds": "tpex_insti",
+   "date": "2026-12-09",
    "ok": true,
-   "info": "HTTP 200 3477B"
+   "info": "rows=864"
   },
   {
-   "ds": "taifex_inst_fut",
-   "date": "2026-12-08",
+   "ds": "tpex_inst_sum",
+   "date": "2026-12-09",
    "ok": true,
-   "info": "HTTP 200 33925B"
-  },
-  {
-   "ds": "taifex_inst_cp",
-   "date": "2026-12-08",
-   "ok": true,
-   "info": "HTTP 200 15564B"
-  },
-  {
-   "ds": "taifex_pcr",
-   "date": "2026-12-08",
-   "ok": true,
-   "info": "HTTP 200 3386B"
-  },
-  {
-   "ds": "twse_exr_pre",
-   "date": null,
-   "ok": true,
-   "info": "rows=59"
-  },
-  {
-   "ds": "tpex_exr_pre",
-   "date": null,
-   "ok": true,
-   "info": "rows=67"
-  },
-  {
-   "ds": "twse_divpol",
-   "date": null,
-   "ok": true,
-   "info": "rows=1280"
-  },
-  {
-   "ds": "tpex_divpol",
-   "date": null,
-   "ok": true,
-   "info": "rows=2483"
-  },
-  {
-   "ds": "twse_exrd",
-   "date": null,
-   "ok": true,
-   "info": "new=0 todo=0 left=0"
+   "info": "rows=8"
   }
  ]
 }
