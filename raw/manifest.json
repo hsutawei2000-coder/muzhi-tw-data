@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 09:28",
+ "updated": "2026-12-09 14:31",
  "datasets": {
   "taifex_inst_cp": {
    "n": 13,
@@ -122,7 +122,7 @@
    "ds": "taifex_txf",
    "date": "2026-12",
    "ok": true,
-   "info": "rows=18"
+   "info": "rows=21"
   },
   {
    "ds": "taifex_pcr_m",
@@ -134,7 +134,7 @@
    "ds": "taifex_inst_fo",
    "date": "2026-12-08",
    "ok": true,
-   "info": "HTTP 200 1482B"
+   "info": "HTTP 200 3477B"
   },
   {
    "ds": "taifex_inst_fut",
