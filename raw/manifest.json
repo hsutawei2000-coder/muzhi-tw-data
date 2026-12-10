@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 07:41",
+ "updated": "2026-12-10 08:20",
  "datasets": {
   "taifex_inst_cp": {
    "n": 13,
@@ -57,19 +57,19 @@
    "last": "2026-12-09"
   },
   "tpex_margin": {
-   "n": 242,
+   "n": 243,
    "first": "2025-12-08",
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "tpex_qfii": {
-   "n": 242,
+   "n": 243,
    "first": "2025-12-08",
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "tpex_sbl": {
-   "n": 242,
+   "n": 243,
    "first": "2025-12-08",
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "twse_bfi82u": {
    "n": 256,
@@ -97,19 +97,19 @@
    "last": "2026"
   },
   "twse_margin": {
-   "n": 242,
+   "n": 243,
    "first": "2025-12-08",
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "twse_qfii": {
-   "n": 244,
+   "n": 245,
    "first": "2025-12-08",
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "twse_sbl": {
-   "n": 242,
+   "n": 243,
    "first": "2025-12-08",
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "twse_t86": {
    "n": 34,
@@ -117,5 +117,114 @@
    "last": "2026-12-09"
   }
  },
- "lastRun": []
+ "lastRun": [
+  {
+   "ds": "twse_margin",
+   "date": "2026-12-09",
+   "ok": true,
+   "info": "rows=1323"
+  },
+  {
+   "ds": "twse_sbl",
+   "date": "2026-12-09",
+   "ok": true,
+   "info": "rows=1324"
+  },
+  {
+   "ds": "twse_qfii",
+   "date": "2026-12-09",
+   "ok": true,
+   "info": "rows=1382"
+  },
+  {
+   "ds": "tpex_margin",
+   "date": "2026-12-09",
+   "ok": true,
+   "info": "rows=926"
+  },
+  {
+   "ds": "tpex_sbl",
+   "date": "2026-12-09",
+   "ok": true,
+   "info": "rows=936"
+  },
+  {
+   "ds": "tpex_qfii",
+   "date": "2026-12-09",
+   "ok": true,
+   "info": "rows=901"
+  },
+  {
+   "ds": "taifex_txf",
+   "date": "2026-12",
+   "ok": true,
+   "info": "rows=21"
+  },
+  {
+   "ds": "taifex_pcr_m",
+   "date": "2026-12",
+   "ok": true,
+   "info": "rows=7"
+  },
+  {
+   "ds": "taifex_inst_fo",
+   "date": "2026-12-08",
+   "ok": true,
+   "info": "HTTP 200 3477B"
+  },
+  {
+   "ds": "taifex_inst_fut",
+   "date": "2026-12-08",
+   "ok": true,
+   "info": "HTTP 200 33925B"
+  },
+  {
+   "ds": "taifex_inst_cp",
+   "date": "2026-12-08",
+   "ok": true,
+   "info": "HTTP 200 15564B"
+  },
+  {
+   "ds": "taifex_pcr",
+   "date": "2026-12-08",
+   "ok": true,
+   "info": "HTTP 200 3386B"
+  },
+  {
+   "ds": "twse_exr_pre",
+   "date": null,
+   "ok": true,
+   "info": "rows=61"
+  },
+  {
+   "ds": "tpex_exr_pre",
+   "date": null,
+   "ok": true,
+   "info": "rows=67"
+  },
+  {
+   "ds": "twse_divpol",
+   "date": null,
+   "ok": true,
+   "info": "rows=1280"
+  },
+  {
+   "ds": "tpex_divpol",
+   "date": null,
+   "ok": true,
+   "info": "rows=2483"
+  },
+  {
+   "ds": "twse_exr",
+   "date": "2026-11",
+   "ok": false,
+   "info": "HTTP 404"
+  },
+  {
+   "ds": "twse_exrd",
+   "date": null,
+   "ok": true,
+   "info": "new=1 todo=1 left=0"
+  }
+ ]
 }
