@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-10 08:20",
+ "updated": "2026-12-10 13:07",
  "datasets": {
   "taifex_inst_cp": {
-   "n": 13,
+   "n": 14,
    "first": "2026-11-20",
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "taifex_inst_fo": {
-   "n": 13,
+   "n": 14,
    "first": "2026-11-20",
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "taifex_inst_fut": {
-   "n": 13,
+   "n": 14,
    "first": "2026-11-20",
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "taifex_pcr": {
-   "n": 13,
+   "n": 14,
    "first": "2026-11-20",
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "taifex_pcr_m": {
    "n": 14,
@@ -119,42 +119,6 @@
  },
  "lastRun": [
   {
-   "ds": "twse_margin",
-   "date": "2026-12-09",
-   "ok": true,
-   "info": "rows=1323"
-  },
-  {
-   "ds": "twse_sbl",
-   "date": "2026-12-09",
-   "ok": true,
-   "info": "rows=1324"
-  },
-  {
-   "ds": "twse_qfii",
-   "date": "2026-12-09",
-   "ok": true,
-   "info": "rows=1382"
-  },
-  {
-   "ds": "tpex_margin",
-   "date": "2026-12-09",
-   "ok": true,
-   "info": "rows=926"
-  },
-  {
-   "ds": "tpex_sbl",
-   "date": "2026-12-09",
-   "ok": true,
-   "info": "rows=936"
-  },
-  {
-   "ds": "tpex_qfii",
-   "date": "2026-12-09",
-   "ok": true,
-   "info": "rows=901"
-  },
-  {
    "ds": "taifex_txf",
    "date": "2026-12",
    "ok": true,
@@ -168,27 +132,27 @@
   },
   {
    "ds": "taifex_inst_fo",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "ok": true,
-   "info": "HTTP 200 3477B"
+   "info": "HTTP 200 1496B"
   },
   {
    "ds": "taifex_inst_fut",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "ok": true,
-   "info": "HTTP 200 33925B"
+   "info": "HTTP 200 6185B"
   },
   {
    "ds": "taifex_inst_cp",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "ok": true,
-   "info": "HTTP 200 15564B"
+   "info": "HTTP 200 2821B"
   },
   {
    "ds": "taifex_pcr",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "ok": true,
-   "info": "HTTP 200 3386B"
+   "info": "HTTP 200 1261B"
   },
   {
    "ds": "twse_exr_pre",
@@ -215,16 +179,10 @@
    "info": "rows=2483"
   },
   {
-   "ds": "twse_exr",
-   "date": "2026-11",
-   "ok": false,
-   "info": "HTTP 404"
-  },
-  {
    "ds": "twse_exrd",
    "date": null,
    "ok": true,
-   "info": "new=1 todo=1 left=0"
+   "info": "new=0 todo=0 left=0"
   }
  ]
 }
