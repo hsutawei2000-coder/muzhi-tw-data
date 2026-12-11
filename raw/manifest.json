@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 15:12",
+ "updated": "2026-12-11 15:50",
  "datasets": {
   "taifex_inst_cp": {
    "n": 15,
@@ -159,24 +159,6 @@
    "date": "2026-12-11",
    "ok": false,
    "info": "很抱歉，沒有符合條件的資料!"
-  },
-  {
-   "ds": "twse_bfi82u",
-   "date": "2026-12-11",
-   "ok": true,
-   "info": "rows=6"
-  },
-  {
-   "ds": "tpex_insti",
-   "date": "2026-12-11",
-   "ok": true,
-   "info": "rows=897"
-  },
-  {
-   "ds": "tpex_inst_sum",
-   "date": "2026-12-11",
-   "ok": true,
-   "info": "rows=8"
   },
   {
    "ds": "taifex_txf",
