@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 19:11",
+ "updated": "2026-12-11 19:27",
  "datasets": {
   "taifex_inst_cp": {
    "n": 15,
@@ -62,9 +62,9 @@
    "last": "2026-12-10"
   },
   "tpex_qfii": {
-   "n": 244,
+   "n": 245,
    "first": "2025-12-08",
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "tpex_sbl": {
    "n": 244,
@@ -119,10 +119,106 @@
  },
  "lastRun": [
   {
-   "ds": "twse_t86",
+   "ds": "twse_margin",
+   "date": "2026-12-11",
+   "ok": false,
+   "info": "很抱歉，沒有符合條件的資料"
+  },
+  {
+   "ds": "twse_sbl",
+   "date": "2026-12-11",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "twse_qfii",
+   "date": "2026-12-11",
+   "ok": false,
+   "info": "查詢日期大於可查詢最大日期，請重新查詢!"
+  },
+  {
+   "ds": "tpex_margin",
+   "date": "2026-12-11",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "tpex_sbl",
+   "date": "2026-12-11",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "tpex_qfii",
    "date": "2026-12-11",
    "ok": true,
-   "info": "rows=1358"
+   "info": "rows=899"
+  },
+  {
+   "ds": "taifex_txf",
+   "date": "2026-12",
+   "ok": true,
+   "info": "rows=27"
+  },
+  {
+   "ds": "taifex_pcr_m",
+   "date": "2026-12",
+   "ok": true,
+   "info": "rows=9"
+  },
+  {
+   "ds": "taifex_inst_fo",
+   "date": "2026-12-10",
+   "ok": true,
+   "info": "HTTP 200 1489B"
+  },
+  {
+   "ds": "taifex_inst_fut",
+   "date": "2026-12-10",
+   "ok": true,
+   "info": "HTTP 200 6143B"
+  },
+  {
+   "ds": "taifex_inst_cp",
+   "date": "2026-12-10",
+   "ok": true,
+   "info": "HTTP 200 2795B"
+  },
+  {
+   "ds": "taifex_pcr",
+   "date": "2026-12-10",
+   "ok": true,
+   "info": "HTTP 200 1261B"
+  },
+  {
+   "ds": "twse_exr_pre",
+   "date": null,
+   "ok": true,
+   "info": "rows=59"
+  },
+  {
+   "ds": "tpex_exr_pre",
+   "date": null,
+   "ok": true,
+   "info": "rows=68"
+  },
+  {
+   "ds": "twse_divpol",
+   "date": null,
+   "ok": true,
+   "info": "rows=1280"
+  },
+  {
+   "ds": "tpex_divpol",
+   "date": null,
+   "ok": true,
+   "info": "rows=2483"
+  },
+  {
+   "ds": "twse_exrd",
+   "date": null,
+   "ok": true,
+   "info": "new=0 todo=0 left=0"
   }
  ]
 }
