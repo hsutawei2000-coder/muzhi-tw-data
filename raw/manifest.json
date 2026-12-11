@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 10:53",
+ "updated": "2026-12-11 15:12",
  "datasets": {
   "taifex_inst_cp": {
    "n": 15,
@@ -47,14 +47,14 @@
    "last": "latest"
   },
   "tpex_inst_sum": {
-   "n": 257,
+   "n": 258,
    "first": "2025-11-19",
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "tpex_insti": {
-   "n": 35,
+   "n": 36,
    "first": "2026-10-21",
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "tpex_margin": {
    "n": 244,
@@ -72,9 +72,9 @@
    "last": "2026-12-10"
   },
   "twse_bfi82u": {
-   "n": 257,
+   "n": 258,
    "first": "2025-11-19",
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "twse_divpol": {
    "n": 1,
@@ -120,45 +120,75 @@
  "lastRun": [
   {
    "ds": "twse_margin",
-   "date": "2026-12-10",
-   "ok": true,
-   "info": "rows=1323"
+   "date": "2026-12-11",
+   "ok": false,
+   "info": "很抱歉，沒有符合條件的資料"
   },
   {
    "ds": "twse_sbl",
-   "date": "2026-12-10",
-   "ok": true,
-   "info": "rows=1324"
+   "date": "2026-12-11",
+   "ok": false,
+   "info": "rows=0"
   },
   {
    "ds": "twse_qfii",
-   "date": "2026-12-10",
-   "ok": true,
-   "info": "rows=1382"
+   "date": "2026-12-11",
+   "ok": false,
+   "info": "查詢日期大於可查詢最大日期，請重新查詢!"
   },
   {
    "ds": "tpex_margin",
-   "date": "2026-12-10",
-   "ok": true,
-   "info": "rows=926"
+   "date": "2026-12-11",
+   "ok": false,
+   "info": "rows=0"
   },
   {
    "ds": "tpex_sbl",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "tpex_qfii",
+   "date": "2026-12-11",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "twse_t86",
+   "date": "2026-12-11",
+   "ok": false,
+   "info": "很抱歉，沒有符合條件的資料!"
+  },
+  {
+   "ds": "twse_bfi82u",
+   "date": "2026-12-11",
    "ok": true,
-   "info": "rows=936"
+   "info": "rows=6"
+  },
+  {
+   "ds": "tpex_insti",
+   "date": "2026-12-11",
+   "ok": true,
+   "info": "rows=897"
+  },
+  {
+   "ds": "tpex_inst_sum",
+   "date": "2026-12-11",
+   "ok": true,
+   "info": "rows=8"
   },
   {
    "ds": "taifex_txf",
    "date": "2026-12",
    "ok": true,
-   "info": "rows=24"
+   "info": "rows=27"
   },
   {
    "ds": "taifex_pcr_m",
    "date": "2026-12",
    "ok": true,
-   "info": "rows=8"
+   "info": "rows=9"
   },
   {
    "ds": "taifex_inst_fo",
@@ -194,7 +224,7 @@
    "ds": "tpex_exr_pre",
    "date": null,
    "ok": true,
-   "info": "rows=67"
+   "info": "rows=68"
   },
   {
    "ds": "twse_divpol",
@@ -212,7 +242,7 @@
    "ds": "twse_exrd",
    "date": null,
    "ok": true,
-   "info": "new=1 todo=1 left=0"
+   "info": "new=0 todo=0 left=0"
   }
  ]
 }
