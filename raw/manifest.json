@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 15:34",
+ "updated": "2026-12-16 17:45",
  "datasets": {
   "taifex_inst_cp": {
    "n": 18,
@@ -62,9 +62,9 @@
    "last": "2026-12-15"
   },
   "tpex_qfii": {
-   "n": 247,
+   "n": 248,
    "first": "2025-12-08",
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "tpex_sbl": {
    "n": 247,
@@ -112,9 +112,9 @@
    "last": "2026-12-15"
   },
   "twse_t86": {
-   "n": 38,
+   "n": 39,
    "first": "2026-10-21",
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   }
  },
  "lastRun": [
@@ -151,44 +151,26 @@
   {
    "ds": "tpex_qfii",
    "date": "2026-12-16",
-   "ok": false,
-   "info": "rows=0"
+   "ok": true,
+   "info": "rows=899"
   },
   {
    "ds": "twse_t86",
    "date": "2026-12-16",
-   "ok": false,
-   "info": "很抱歉，沒有符合條件的資料!"
-  },
-  {
-   "ds": "twse_bfi82u",
-   "date": "2026-12-16",
    "ok": true,
-   "info": "rows=6"
-  },
-  {
-   "ds": "tpex_insti",
-   "date": "2026-12-16",
-   "ok": true,
-   "info": "rows=893"
-  },
-  {
-   "ds": "tpex_inst_sum",
-   "date": "2026-12-16",
-   "ok": true,
-   "info": "rows=8"
+   "info": "rows=1353"
   },
   {
    "ds": "taifex_txf",
    "date": "2026-12",
-   "ok": false,
-   "info": "HTTP 403"
+   "ok": true,
+   "info": "rows=36"
   },
   {
    "ds": "taifex_pcr_m",
    "date": "2026-12",
-   "ok": false,
-   "info": "HTTP 403"
+   "ok": true,
+   "info": "rows=12"
   },
   {
    "ds": "taifex_inst_fo",
@@ -218,7 +200,7 @@
    "ds": "twse_exr_pre",
    "date": null,
    "ok": true,
-   "info": "rows=55"
+   "info": "rows=56"
   },
   {
    "ds": "tpex_exr_pre",
