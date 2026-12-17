@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 00:03",
+ "updated": "2026-12-18 03:07",
  "datasets": {
   "taifex_inst_cp": {
    "n": 19,
@@ -118,66 +118,6 @@
   }
  },
  "lastRun": [
-  {
-   "ds": "twse_margin",
-   "date": "2026-12-17",
-   "ok": true,
-   "info": "rows=1324"
-  },
-  {
-   "ds": "twse_sbl",
-   "date": "2026-12-17",
-   "ok": true,
-   "info": "rows=1325"
-  },
-  {
-   "ds": "twse_qfii",
-   "date": "2026-12-17",
-   "ok": true,
-   "info": "rows=1386"
-  },
-  {
-   "ds": "tpex_margin",
-   "date": "2026-12-17",
-   "ok": true,
-   "info": "rows=931"
-  },
-  {
-   "ds": "tpex_sbl",
-   "date": "2026-12-17",
-   "ok": true,
-   "info": "rows=941"
-  },
-  {
-   "ds": "tpex_qfii",
-   "date": "2026-12-17",
-   "ok": true,
-   "info": "rows=901"
-  },
-  {
-   "ds": "twse_t86",
-   "date": "2026-12-17",
-   "ok": true,
-   "info": "rows=1341"
-  },
-  {
-   "ds": "twse_bfi82u",
-   "date": "2026-12-17",
-   "ok": true,
-   "info": "rows=6"
-  },
-  {
-   "ds": "tpex_insti",
-   "date": "2026-12-17",
-   "ok": true,
-   "info": "rows=887"
-  },
-  {
-   "ds": "tpex_inst_sum",
-   "date": "2026-12-17",
-   "ok": true,
-   "info": "rows=8"
-  },
   {
    "ds": "taifex_txf",
    "date": "2026-12",
