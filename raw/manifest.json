@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 09:21",
+ "updated": "2026-12-18 23:59",
  "datasets": {
   "taifex_inst_cp": {
    "n": 20,
@@ -47,9 +47,9 @@
    "last": "latest"
   },
   "tpex_inst_sum": {
-   "n": 262,
+   "n": 263,
    "first": "2025-11-19",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "tpex_insti": {
    "n": 40,
@@ -57,24 +57,24 @@
    "last": "2026-12-17"
   },
   "tpex_margin": {
-   "n": 249,
+   "n": 250,
    "first": "2025-12-08",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "tpex_qfii": {
-   "n": 249,
+   "n": 250,
    "first": "2025-12-08",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "tpex_sbl": {
-   "n": 249,
+   "n": 250,
    "first": "2025-12-08",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "twse_bfi82u": {
-   "n": 262,
+   "n": 263,
    "first": "2025-11-19",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "twse_divpol": {
    "n": 1,
@@ -97,38 +97,98 @@
    "last": "2026"
   },
   "twse_margin": {
-   "n": 249,
+   "n": 250,
    "first": "2025-12-08",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "twse_qfii": {
-   "n": 251,
+   "n": 252,
    "first": "2025-12-08",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "twse_sbl": {
-   "n": 249,
+   "n": 250,
    "first": "2025-12-08",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "twse_t86": {
-   "n": 40,
+   "n": 41,
    "first": "2026-10-21",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   }
  },
  "lastRun": [
   {
+   "ds": "twse_margin",
+   "date": "2026-12-18",
+   "ok": true,
+   "info": "rows=1324"
+  },
+  {
+   "ds": "twse_sbl",
+   "date": "2026-12-18",
+   "ok": true,
+   "info": "rows=1324"
+  },
+  {
+   "ds": "twse_qfii",
+   "date": "2026-12-18",
+   "ok": true,
+   "info": "rows=1386"
+  },
+  {
+   "ds": "tpex_margin",
+   "date": "2026-12-18",
+   "ok": true,
+   "info": "rows=930"
+  },
+  {
+   "ds": "tpex_sbl",
+   "date": "2026-12-18",
+   "ok": true,
+   "info": "rows=940"
+  },
+  {
+   "ds": "tpex_qfii",
+   "date": "2026-12-18",
+   "ok": true,
+   "info": "rows=904"
+  },
+  {
+   "ds": "twse_t86",
+   "date": "2026-12-18",
+   "ok": true,
+   "info": "rows=1355"
+  },
+  {
+   "ds": "twse_bfi82u",
+   "date": "2026-12-18",
+   "ok": true,
+   "info": "rows=6"
+  },
+  {
+   "ds": "tpex_insti",
+   "date": "2026-12-18",
+   "ok": false,
+   "info": "HTTP None b\"TimeoutError('The read operation timed out')\""
+  },
+  {
+   "ds": "tpex_inst_sum",
+   "date": "2026-12-18",
+   "ok": true,
+   "info": "rows=8"
+  },
+  {
    "ds": "taifex_txf",
    "date": "2026-12",
    "ok": true,
-   "info": "rows=39"
+   "info": "rows=42"
   },
   {
    "ds": "taifex_pcr_m",
    "date": "2026-12",
    "ok": true,
-   "info": "rows=13"
+   "info": "rows=14"
   },
   {
    "ds": "taifex_inst_fo",
@@ -158,13 +218,13 @@
    "ds": "twse_exr_pre",
    "date": null,
    "ok": true,
-   "info": "rows=58"
+   "info": "rows=59"
   },
   {
    "ds": "tpex_exr_pre",
    "date": null,
    "ok": true,
-   "info": "rows=67"
+   "info": "rows=71"
   },
   {
    "ds": "twse_divpol",
