@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-22 06:08",
+ "updated": "2026-12-22 06:45",
  "datasets": {
   "taifex_inst_cp": {
-   "n": 21,
+   "n": 22,
    "first": "2026-11-20",
-   "last": "2026-12-18"
+   "last": "2026-12-21"
   },
   "taifex_inst_fo": {
-   "n": 21,
+   "n": 22,
    "first": "2026-11-20",
-   "last": "2026-12-18"
+   "last": "2026-12-21"
   },
   "taifex_inst_fut": {
-   "n": 21,
+   "n": 22,
    "first": "2026-11-20",
-   "last": "2026-12-18"
+   "last": "2026-12-21"
   },
   "taifex_pcr": {
-   "n": 21,
+   "n": 22,
    "first": "2026-11-20",
-   "last": "2026-12-18"
+   "last": "2026-12-21"
   },
   "taifex_pcr_m": {
    "n": 14,
@@ -132,27 +132,27 @@
   },
   {
    "ds": "taifex_inst_fo",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "ok": true,
-   "info": "HTTP 200 1500B"
+   "info": "HTTP 200 1487B"
   },
   {
    "ds": "taifex_inst_fut",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "ok": true,
-   "info": "HTTP 200 6111B"
+   "info": "HTTP 200 6065B"
   },
   {
    "ds": "taifex_inst_cp",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "ok": true,
-   "info": "HTTP 200 2816B"
+   "info": "HTTP 200 2777B"
   },
   {
    "ds": "taifex_pcr",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "ok": true,
-   "info": "HTTP 200 1259B"
+   "info": "HTTP 200 1163B"
   },
   {
    "ds": "twse_exr_pre",
