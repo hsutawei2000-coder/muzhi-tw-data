@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 11:06",
+ "updated": "2026-12-23 01:12",
  "datasets": {
   "taifex_inst_cp": {
    "n": 22,
@@ -47,34 +47,34 @@
    "last": "latest"
   },
   "tpex_inst_sum": {
-   "n": 264,
+   "n": 265,
    "first": "2025-11-19",
-   "last": "2026-12-21"
+   "last": "2026-12-22"
   },
   "tpex_insti": {
-   "n": 42,
+   "n": 43,
    "first": "2026-10-21",
-   "last": "2026-12-21"
+   "last": "2026-12-22"
   },
   "tpex_margin": {
-   "n": 251,
+   "n": 252,
    "first": "2025-12-08",
-   "last": "2026-12-21"
+   "last": "2026-12-22"
   },
   "tpex_qfii": {
-   "n": 251,
+   "n": 252,
    "first": "2025-12-08",
-   "last": "2026-12-21"
+   "last": "2026-12-22"
   },
   "tpex_sbl": {
-   "n": 251,
+   "n": 252,
    "first": "2025-12-08",
-   "last": "2026-12-21"
+   "last": "2026-12-22"
   },
   "twse_bfi82u": {
-   "n": 264,
+   "n": 265,
    "first": "2025-11-19",
-   "last": "2026-12-21"
+   "last": "2026-12-22"
   },
   "twse_divpol": {
    "n": 1,
@@ -97,38 +97,98 @@
    "last": "2026"
   },
   "twse_margin": {
-   "n": 251,
+   "n": 252,
    "first": "2025-12-08",
-   "last": "2026-12-21"
+   "last": "2026-12-22"
   },
   "twse_qfii": {
-   "n": 253,
+   "n": 254,
    "first": "2025-12-08",
-   "last": "2026-12-21"
+   "last": "2026-12-22"
   },
   "twse_sbl": {
-   "n": 251,
+   "n": 252,
    "first": "2025-12-08",
-   "last": "2026-12-21"
+   "last": "2026-12-22"
   },
   "twse_t86": {
-   "n": 42,
+   "n": 43,
    "first": "2026-10-21",
-   "last": "2026-12-21"
+   "last": "2026-12-22"
   }
  },
  "lastRun": [
   {
+   "ds": "twse_margin",
+   "date": "2026-12-22",
+   "ok": true,
+   "info": "rows=1324"
+  },
+  {
+   "ds": "twse_sbl",
+   "date": "2026-12-22",
+   "ok": true,
+   "info": "rows=1325"
+  },
+  {
+   "ds": "twse_qfii",
+   "date": "2026-12-22",
+   "ok": true,
+   "info": "rows=1387"
+  },
+  {
+   "ds": "tpex_margin",
+   "date": "2026-12-22",
+   "ok": true,
+   "info": "rows=930"
+  },
+  {
+   "ds": "tpex_sbl",
+   "date": "2026-12-22",
+   "ok": true,
+   "info": "rows=940"
+  },
+  {
+   "ds": "tpex_qfii",
+   "date": "2026-12-22",
+   "ok": true,
+   "info": "rows=904"
+  },
+  {
+   "ds": "twse_t86",
+   "date": "2026-12-22",
+   "ok": true,
+   "info": "rows=1325"
+  },
+  {
+   "ds": "twse_bfi82u",
+   "date": "2026-12-22",
+   "ok": true,
+   "info": "rows=6"
+  },
+  {
+   "ds": "tpex_insti",
+   "date": "2026-12-22",
+   "ok": true,
+   "info": "rows=869"
+  },
+  {
+   "ds": "tpex_inst_sum",
+   "date": "2026-12-22",
+   "ok": true,
+   "info": "rows=8"
+  },
+  {
    "ds": "taifex_txf",
    "date": "2026-12",
    "ok": true,
-   "info": "rows=45"
+   "info": "rows=48"
   },
   {
    "ds": "taifex_pcr_m",
    "date": "2026-12",
    "ok": true,
-   "info": "rows=15"
+   "info": "rows=16"
   },
   {
    "ds": "taifex_inst_fo",
@@ -158,7 +218,7 @@
    "ds": "twse_exr_pre",
    "date": null,
    "ok": true,
-   "info": "rows=28"
+   "info": "rows=26"
   },
   {
    "ds": "tpex_exr_pre",
@@ -182,7 +242,7 @@
    "ds": "twse_exrd",
    "date": null,
    "ok": true,
-   "info": "new=0 todo=0 left=0"
+   "info": "new=1 todo=1 left=0"
   }
  ]
 }
