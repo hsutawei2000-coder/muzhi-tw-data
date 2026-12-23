@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 00:52",
+ "updated": "2026-12-24 04:01",
  "datasets": {
   "taifex_inst_cp": {
    "n": 23,
@@ -57,9 +57,9 @@
    "last": "2026-12-23"
   },
   "tpex_margin": {
-   "n": 252,
+   "n": 253,
    "first": "2025-12-08",
-   "last": "2026-12-22"
+   "last": "2026-12-23"
   },
   "tpex_qfii": {
    "n": 253,
@@ -119,40 +119,10 @@
  },
  "lastRun": [
   {
-   "ds": "twse_margin",
-   "date": "2026-12-23",
-   "ok": true,
-   "info": "rows=1324"
-  },
-  {
-   "ds": "twse_sbl",
-   "date": "2026-12-23",
-   "ok": true,
-   "info": "rows=1325"
-  },
-  {
-   "ds": "twse_qfii",
-   "date": "2026-12-23",
-   "ok": true,
-   "info": "rows=1387"
-  },
-  {
    "ds": "tpex_margin",
    "date": "2026-12-23",
-   "ok": false,
-   "info": "HTTP None b\"TimeoutError('The read operation timed out')\""
-  },
-  {
-   "ds": "tpex_sbl",
-   "date": "2026-12-23",
    "ok": true,
-   "info": "rows=941"
-  },
-  {
-   "ds": "tpex_qfii",
-   "date": "2026-12-23",
-   "ok": true,
-   "info": "rows=904"
+   "info": "rows=931"
   },
   {
    "ds": "taifex_txf",
