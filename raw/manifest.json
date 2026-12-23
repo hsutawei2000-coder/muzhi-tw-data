@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 04:01",
+ "updated": "2026-12-24 04:55",
  "datasets": {
   "taifex_inst_cp": {
    "n": 23,
@@ -118,12 +118,6 @@
   }
  },
  "lastRun": [
-  {
-   "ds": "tpex_margin",
-   "date": "2026-12-23",
-   "ok": true,
-   "info": "rows=931"
-  },
   {
    "ds": "taifex_txf",
    "date": "2026-12",
