@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 10:14",
+ "updated": "2026-12-26 00:53",
  "datasets": {
   "taifex_inst_cp": {
    "n": 25,
@@ -118,6 +118,66 @@
   }
  },
  "lastRun": [
+  {
+   "ds": "twse_margin",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "很抱歉，沒有符合條件的資料"
+  },
+  {
+   "ds": "twse_sbl",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "twse_qfii",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "查詢日期大於可查詢最大日期，請重新查詢!"
+  },
+  {
+   "ds": "tpex_margin",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "tpex_sbl",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "tpex_qfii",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "twse_t86",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "很抱歉，沒有符合條件的資料!"
+  },
+  {
+   "ds": "twse_bfi82u",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "很抱歉，沒有符合條件的資料!"
+  },
+  {
+   "ds": "tpex_insti",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "tpex_inst_sum",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "rows=0"
+  },
   {
    "ds": "taifex_txf",
    "date": "2026-12",
