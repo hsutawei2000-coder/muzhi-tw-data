@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 19:13",
+ "updated": "2027-01-01 01:29",
  "datasets": {
   "taifex_inst_cp": {
    "n": 28,
@@ -37,9 +37,9 @@
    "last": "latest"
   },
   "tpex_exr": {
-   "n": 204,
+   "n": 205,
    "first": "2010-01",
-   "last": "2026-12"
+   "last": "2027-01"
   },
   "tpex_exr_pre": {
    "n": 1,
@@ -57,19 +57,19 @@
    "last": "2026-12-31"
   },
   "tpex_margin": {
-   "n": 257,
+   "n": 258,
    "first": "2025-12-08",
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "tpex_qfii": {
-   "n": 257,
+   "n": 258,
    "first": "2025-12-08",
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "tpex_sbl": {
-   "n": 257,
+   "n": 258,
    "first": "2025-12-08",
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "twse_bfi82u": {
    "n": 271,
@@ -82,9 +82,9 @@
    "last": "latest"
   },
   "twse_exr": {
-   "n": 204,
+   "n": 205,
    "first": "2010-01",
-   "last": "2026-12"
+   "last": "2027-01"
   },
   "twse_exr_pre": {
    "n": 1,
@@ -97,19 +97,19 @@
    "last": "2026"
   },
   "twse_margin": {
-   "n": 257,
+   "n": 258,
    "first": "2025-12-08",
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "twse_qfii": {
-   "n": 259,
+   "n": 260,
    "first": "2025-12-08",
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "twse_sbl": {
-   "n": 257,
+   "n": 258,
    "first": "2025-12-08",
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "twse_t86": {
    "n": 49,
@@ -119,28 +119,76 @@
  },
  "lastRun": [
   {
-   "ds": "twse_t86",
+   "ds": "twse_margin",
    "date": "2026-12-31",
    "ok": true,
-   "info": "rows=1325"
+   "info": "rows=1323"
   },
   {
-   "ds": "twse_bfi82u",
+   "ds": "twse_sbl",
    "date": "2026-12-31",
    "ok": true,
-   "info": "rows=6"
+   "info": "rows=1324"
   },
   {
-   "ds": "tpex_insti",
+   "ds": "twse_qfii",
    "date": "2026-12-31",
    "ok": true,
-   "info": "rows=877"
+   "info": "rows=1386"
   },
   {
-   "ds": "tpex_inst_sum",
+   "ds": "tpex_margin",
    "date": "2026-12-31",
    "ok": true,
-   "info": "rows=8"
+   "info": "rows=931"
+  },
+  {
+   "ds": "tpex_sbl",
+   "date": "2026-12-31",
+   "ok": true,
+   "info": "rows=942"
+  },
+  {
+   "ds": "tpex_qfii",
+   "date": "2026-12-31",
+   "ok": true,
+   "info": "rows=907"
+  },
+  {
+   "ds": "twse_margin",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "很抱歉，沒有符合條件的資料"
+  },
+  {
+   "ds": "twse_sbl",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "twse_qfii",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "tpex_margin",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "tpex_sbl",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "tpex_qfii",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "rows=0"
   },
   {
    "ds": "twse_t86",
@@ -165,6 +213,72 @@
    "date": "2026-12-25",
    "ok": false,
    "info": "rows=0"
+  },
+  {
+   "ds": "taifex_txf",
+   "date": "2027-01",
+   "ok": false,
+   "info": "not cp950"
+  },
+  {
+   "ds": "taifex_pcr_m",
+   "date": "2027-01",
+   "ok": false,
+   "info": "日期,賣權成交量,買權成交量,買賣權成交量比率%,賣權未平倉量,買權未平倉量,買賣權未平倉量比率%"
+  },
+  {
+   "ds": "taifex_inst_fo",
+   "date": "2026-12-30",
+   "ok": true,
+   "info": "HTTP 200 1495B"
+  },
+  {
+   "ds": "taifex_inst_fut",
+   "date": "2026-12-30",
+   "ok": true,
+   "info": "HTTP 200 5933B"
+  },
+  {
+   "ds": "taifex_inst_cp",
+   "date": "2026-12-30",
+   "ok": true,
+   "info": "HTTP 200 2780B"
+  },
+  {
+   "ds": "taifex_pcr",
+   "date": "2026-12-30",
+   "ok": true,
+   "info": "HTTP 200 1212B"
+  },
+  {
+   "ds": "twse_exr_pre",
+   "date": null,
+   "ok": true,
+   "info": "rows=22"
+  },
+  {
+   "ds": "tpex_exr_pre",
+   "date": null,
+   "ok": true,
+   "info": "rows=23"
+  },
+  {
+   "ds": "twse_divpol",
+   "date": null,
+   "ok": true,
+   "info": "rows=1287"
+  },
+  {
+   "ds": "tpex_divpol",
+   "date": null,
+   "ok": true,
+   "info": "rows=2483"
+  },
+  {
+   "ds": "twse_exrd",
+   "date": null,
+   "ok": true,
+   "info": "new=0 todo=0 left=0"
   }
  ]
 }
