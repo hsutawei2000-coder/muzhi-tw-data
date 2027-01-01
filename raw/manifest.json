@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 05:25",
+ "updated": "2027-01-02 05:52",
  "datasets": {
   "taifex_inst_cp": {
    "n": 28,
@@ -254,25 +254,25 @@
    "ds": "taifex_inst_fo",
    "date": null,
    "ok": false,
-   "info": "HTTP 403 4548B"
+   "info": "HTTP 403 4550B"
   },
   {
    "ds": "taifex_inst_fut",
    "date": null,
    "ok": false,
-   "info": "HTTP 403 4548B"
+   "info": "HTTP 403 4550B"
   },
   {
    "ds": "taifex_inst_cp",
    "date": null,
    "ok": false,
-   "info": "HTTP 403 4548B"
+   "info": "HTTP 403 4550B"
   },
   {
    "ds": "taifex_pcr",
    "date": null,
    "ok": false,
-   "info": "HTTP 403 4548B"
+   "info": "HTTP 403 4550B"
   },
   {
    "ds": "twse_exr_pre",
