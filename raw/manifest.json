@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 07:41",
+ "updated": "2027-01-01 10:32",
  "datasets": {
   "taifex_inst_cp": {
    "n": 28,
@@ -119,6 +119,42 @@
  },
  "lastRun": [
   {
+   "ds": "twse_margin",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "很抱歉，沒有符合條件的資料"
+  },
+  {
+   "ds": "twse_sbl",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "twse_qfii",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "tpex_margin",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "tpex_sbl",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
+   "ds": "tpex_qfii",
+   "date": "2026-12-25",
+   "ok": false,
+   "info": "rows=0"
+  },
+  {
    "ds": "twse_t86",
    "date": "2026-12-25",
    "ok": false,
@@ -141,6 +177,72 @@
    "date": "2026-12-25",
    "ok": false,
    "info": "rows=0"
+  },
+  {
+   "ds": "taifex_txf",
+   "date": "2027-01",
+   "ok": false,
+   "info": "HTTP 403"
+  },
+  {
+   "ds": "taifex_pcr_m",
+   "date": "2027-01",
+   "ok": false,
+   "info": "HTTP 403"
+  },
+  {
+   "ds": "taifex_inst_fo",
+   "date": null,
+   "ok": false,
+   "info": "HTTP 403 4547B"
+  },
+  {
+   "ds": "taifex_inst_fut",
+   "date": null,
+   "ok": false,
+   "info": "HTTP 403 4547B"
+  },
+  {
+   "ds": "taifex_inst_cp",
+   "date": null,
+   "ok": false,
+   "info": "HTTP 403 4547B"
+  },
+  {
+   "ds": "taifex_pcr",
+   "date": null,
+   "ok": false,
+   "info": "HTTP 403 4547B"
+  },
+  {
+   "ds": "twse_exr_pre",
+   "date": null,
+   "ok": true,
+   "info": "rows=22"
+  },
+  {
+   "ds": "tpex_exr_pre",
+   "date": null,
+   "ok": true,
+   "info": "rows=23"
+  },
+  {
+   "ds": "twse_divpol",
+   "date": null,
+   "ok": true,
+   "info": "rows=1286"
+  },
+  {
+   "ds": "tpex_divpol",
+   "date": null,
+   "ok": true,
+   "info": "rows=2483"
+  },
+  {
+   "ds": "twse_exrd",
+   "date": null,
+   "ok": true,
+   "info": "new=0 todo=0 left=0"
   }
  ]
 }
